@@ -1,0 +1,1 @@
+From JabRef v2.80 on, plugins are not supported any more. Please follow https://github.com/JabRef/jabref/pull/101 for downloading of files.
